@@ -103,12 +103,10 @@ La landing debe presentar de forma clara la propuesta de valor para comercios y 
 El trabajo se considera terminado cuando:
 
 * Existe una landing page completamente funcional en:
-
   * `index.html`
   * `style` resuelto con TailwindCSS
   * `script.js` para interacciones
 * La página incluye todas las secciones clave:
-
   * hero
   * servicios
   * beneficios
