@@ -25,7 +25,7 @@ La landing **contará con sección de banners para realizar promociones o comuni
 
 En esta landing, deberemos poder **habilitar o inhabilitar un chat IA widget**, y su funcionalidad principal será habilitar interacciones en lenguaje natural con los clientes.
 
-Para la landing, se tiene pensado habilitar la posibilidad de "modo limpio", al cual definimos como un modo opcional de prender y apagar, que al encenderse cambia la vista de la landing por un lienzo en blanco, al estilo de buscador google, donde se interacciona con IA. 
+Para la landing, se tiene pensado habilitar la posibilidad de "modo limpio", al cual definimos como un modo opcional de prender y apagar, que al prenderse cambia la vista de la landing por un lienzo en blanco, al estilo de buscador google, donde se interacciona con IA. 
 
 ---
 
